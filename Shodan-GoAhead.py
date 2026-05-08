@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-#Run: shodan download tests.txt 'http.html_hash:-970138862' --limit 1000
-#Then: tyoe tests.text | python Shodan-GoAhead.py
+#Run: shodan download tests.gz 'http.html_hash:-970138862' --limit 1000
+#Then: tyoe tests.gz | python Shodan-GoAhead.py
 
 import sys
 import re
